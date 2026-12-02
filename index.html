@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benjamin Ochom — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name, a web developer building responsive, accessible websites." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">Benjamin<span>Ochom</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">☰</button>
+      <ul id="primary-nav" class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li> <div class="rail-foot">
+    <button class="icon-btn" data-theme-toggle aria-label="Switch to light mode"></button>
+    <span class="rail-meta" id="railCount"></span>
+  </div></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Hello, I’m</p>
+        <h1>Benjamin </h1>
+        <p class="lead">A web developer creating clean, responsive, and user-friendly websites.</p>
+        <div class="hero-actions">
+          <a class="btn" href="projects.html">View Projects</a>
+          <a class="btn btn-outline" href="contact.html">Contact Me</a>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h2>What I Do</h2>
+        <div class="grid-3">
+          <article class="card"><h3>Web Development</h3><p>Responsive websites built with HTML, CSS, and JavaScript.</p></article>
+          <article class="card"><h3>UI Design</h3><p>Simple, accessible interfaces with strong visual hierarchy.</p></article>
+          <article class="card"><h3>Problem Solving</h3><p>Turning ideas into functional, maintainable web experiences.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>© <span id="year"></span> DIT/26D/U/A1144. All rights reserved.</p></div></footer>
+  <script src="main.js"></script>
+</body>
+</html>

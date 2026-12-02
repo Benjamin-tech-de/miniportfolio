@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Benjamin Ochom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">Benjamin<span>Ochom</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">☰</button>
+      <ul id="primary-nav" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="section">
+    <div class="container narrow">
+      <h1>Contact Me</h1>
+      <p class="lead">Have a project or opportunity in mind? Send me a message.</p>
+      <form id="contact-form" novalidate>
+        <div class="form-group"><label for="name">Name</label><input id="name" name="name" type="text" required /><small class="error" data-error-for="name"></small></div>
+        <div class="form-group"><label for="email">Email</label><input id="email" name="email" type="email" required /><small class="error" data-error-for="email"></small></div>
+        <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea><small class="error" data-error-for="message"></small></div>
+        <button class="btn" type="submit">Send Message</button>
+        <p id="form-status" class="form-status" role="status"></p>
+      </form>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container"><p>© <span id="year"></span> DIT/26D/U/A1144. All rights reserved.</p></div></footer>
+  <script src="main.js"></script>
+</body>
+</html>
